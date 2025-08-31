@@ -1,0 +1,8 @@
+{
+  "name": "finance-ai-tracker-monorepo",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "npm --prefix backend run dev"
+  }
+}
